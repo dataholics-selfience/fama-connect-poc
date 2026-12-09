@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="346" role="img" aria-label="Global importance - mean |SHAP| (log-odds)" font-family="system-ui,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#14213d">Global importance - mean |SHAP| (log-odds)</text>
+<text x="16" y="44" fill="#5b6577">SYNTHETIC data and model - demonstration only</text>
+<text x="16" y="76" fill="#14213d">Children's product</text>
+<rect x="250" y="62" width="420.0" height="16" rx="4" fill="#1d4ed8"/>
+<text x="678.0" y="75" fill="#5b6577">0.546</text>
+<text x="16" y="102" fill="#14213d">Food-contact product</text>
+<rect x="250" y="88" width="294.1" height="16" rx="4" fill="#1d4ed8"/>
+<text x="552.1" y="101" fill="#5b6577">0.382</text>
+<text x="16" y="128" fill="#14213d">Order value (USD)</text>
+<rect x="250" y="114" width="258.8" height="16" rx="4" fill="#1d4ed8"/>
+<text x="516.8" y="127" fill="#5b6577">0.336</text>
+<text x="16" y="154" fill="#14213d">'Made in USA' claim requested</text>
+<rect x="250" y="140" width="173.9" height="16" rx="4" fill="#1d4ed8"/>
+<text x="431.9" y="153" fill="#5b6577">0.226</text>
+<text x="16" y="180" fill="#14213d">Prop 65 flag</text>
+<rect x="250" y="166" width="156.0" height="16" rx="4" fill="#1d4ed8"/>
+<text x="414.0" y="179" fill="#5b6577">0.203</text>
+<text x="16" y="206" fill="#14213d">Other marketing claim requested</text>
+<rect x="250" y="192" width="118.0" height="16" rx="4" fill="#1d4ed8"/>
+<text x="376.0" y="205" fill="#5b6577">0.153</text>
+<text x="16" y="232" fill="#14213d">Quantity</text>
+<rect x="250" y="218" width="68.8" height="16" rx="4" fill="#1d4ed8"/>
+<text x="326.8" y="231" fill="#5b6577">0.089</text>
+<text x="16" y="258" fill="#14213d">Rush order</text>
+<rect x="250" y="244" width="55.8" height="16" rx="4" fill="#1d4ed8"/>
+<text x="313.8" y="257" fill="#5b6577">0.072</text>
+<text x="16" y="284" fill="#14213d">Ships to California</text>
+<rect x="250" y="270" width="31.8" height="16" rx="4" fill="#1d4ed8"/>
+<text x="289.8" y="283" fill="#5b6577">0.041</text>
+<text x="16" y="310" fill="#14213d">Imported product</text>
+<rect x="250" y="296" width="31.1" height="16" rx="4" fill="#1d4ed8"/>
+<text x="289.1" y="309" fill="#5b6577">0.040</text>
+<text x="16" y="336" fill="#14213d">Imprint colors</text>
+<rect x="250" y="322" width="22.7" height="16" rx="4" fill="#1d4ed8"/>
+<text x="280.7" y="335" fill="#5b6577">0.029</text>
+</svg>

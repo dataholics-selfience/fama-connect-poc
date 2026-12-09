@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regulator pack {{ p.decision.id }}</title><style>{% include '_base.css' %}@media print{.banner{position:static}body{background:#fff}.card{break-inside:avoid}}</style></head><body>
+<div class="banner">{{ p.disclaimer }}</div>
+<main>
+<h1>Regulator pack - decision {{ p.decision.id }}</h1>
+<p class="sub">Generated {{ p.generated_at }} - pack v{{ p.pack_version }} - trace {{ p.decision.trace_id }}</p>
+<div class="card"><h2>Outcome</h2><p><span class="pill {{ p.decision.outcome }}">{{ p.decision.outcome|upper }}</span> {% if p.decision.code %}code <code>{{ p.decision.code }}</code>{% endif %}
+- {{ p.decision.attempts }} of {{ p.decision.max_attempts }} attempts - {{ p.decision.latency_ms }} ms - model {{ p.decision.language_model }}{% if p.decision.erased %} - <b>content erased on request/retention; tombstone and audit hashes remain</b>{% endif %}</p>
+{% if p.result.narrative %}<p>{{ p.result.narrative }}</p>{% elif p.result.public_message %}<p>{{ p.result.public_message }}</p>{% endif %}
+{% if p.result.quote %}<table>{% for k, v in p.result.quote.items() %}<tr><th>{{ k }}</th><td class="mono">{{ v }}</td></tr>{% endfor %}</table>{% endif %}</div>
+<div class="card" style="margin-top:14px"><h2>Verification trail</h2><p class="sub">{{ p.verification.rule }}</p>
+<table><tr><th>attempt</th><th>query</th><th>output</th><th>narrative</th><th>named violations</th></tr>
+{% for a in p.verification.attempts %}<tr><td>{{ a.attempt }}</td><td>{{ a.query }}</td><td>{{ a.output }}</td><td>{{ a.narrative }}</td>
+<td class="mono">{% for v in a.violations %}{{ v.check }}:{{ v.code }}{% if v.detail %} ({{ v.detail }}){% endif %}<br>{% endfor %}</td></tr>{% endfor %}</table></div>
+<div class="card" style="margin-top:14px"><h2>Compliance review and explainability</h2>
+{% if p.compliance.review %}<p>Review required: <b>{{ 'YES' if p.compliance.review.needs_compliance_review else 'no' }}</b> - deterministic rules decide; the advisory model can only add review.</p>
+<table><tr><th>rule</th><th>regulation (design mapping)</th><th>reason</th></tr>{% for t in p.compliance.review.rule_triggers %}<tr><td>{{ t.code }}</td><td>{{ t.regulation_name }}</td><td>{{ t.reason }}</td></tr>{% else %}<tr><td colspan="3" class="sub">No rule fired.</td></tr>{% endfor %}</table>
+{% set m = p.compliance.review.model_score %}<p class="sub">Advisory score {{ m.probability }} (base {{ m.base_value }}); SHAP additivity error {{ m.additivity_error }} -> {{ 'holds' if m.additive else 'VIOLATED' }}. Synthetic model.</p>
+<table><tr><th>feature</th><th>value</th><th>SHAP (log-odds)</th></tr>{% for c in m.contributions %}<tr><td>{{ c.label }}</td><td>{{ c.value }}</td><td class="mono">{{ c.shap }}</td></tr>{% endfor %}</table>
+{% else %}<p class="sub">No compliance assessment: the request did not reach pricing.</p>{% endif %}
+<h2 style="margin-top:12px">Regulations mapped to this decision</h2><table>{% for k, r in p.compliance.regulations.items() %}<tr><th>{{ r.name }}</th><td>{{ r.control }}</td></tr>{% endfor %}</table></div>
+<div class="card" style="margin-top:14px"><h2>Privacy actions</h2><ul>{% for a in p.privacy.actions %}<li class="mono">{{ a }}</li>{% endfor %}</ul>
+<p class="sub">Request as seen by the model (PII redacted): <code>{{ p.request.message_redacted if p.request.message_redacted else '[erased]' }}</code> - subject {{ p.request.subject or 'anonymous' }} - retain until {{ p.privacy.retain_until }} - do-not-sell/share: {{ p.privacy.do_not_sell_share }}</p></div>
+<div class="card" style="margin-top:14px"><h2>Audit chain</h2><p>Chain verification: <b>{{ 'VALID' if p.audit.chain.valid else 'BROKEN' }}</b> ({{ p.audit.chain.checked }} blocks)</p>
+<table><tr><th>#</th><th>event</th><th>block hash</th><th>previous hash</th></tr>{% for b in p.audit.blocks %}<tr><td>{{ b.index }}</td><td>{{ b.event_type }}</td><td class="mono">{{ b.block_hash }}</td><td class="mono">{{ b.previous_hash }}</td></tr>{% endfor %}</table></div>
+<div class="card" style="margin-top:14px"><h2>Limits of this pack</h2><ul>{% for l in p.limits %}<li>{{ l }}</li>{% endfor %}</ul></div>
+</main></body></html>

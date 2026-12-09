@@ -1,0 +1,1155 @@
+[
+  {
+    "sku": "DW-1001",
+    "name": "Insulated Steel Bottle 20oz",
+    "category": "drinkware",
+    "description": "Double-wall vacuum insulated stainless bottle, keeps drinks cold 24h",
+    "tags": [
+      "thermos",
+      "bottle",
+      "tumbler",
+      "insulated"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "11.40"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "10.49"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "9.69"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "8.89"
+      }
+    ],
+    "setup_per_color": "35.00",
+    "extra_color_per_unit": "0.10",
+    "max_colors": 5,
+    "moq": 100,
+    "lead_days": 10,
+    "rush_days": 6,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": true,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "DW-1002",
+    "name": "Insulated Steel Tumbler 30oz",
+    "category": "drinkware",
+    "description": "Stainless tumbler with press-in lid, fits cup holders",
+    "tags": [
+      "tumbler",
+      "thermos",
+      "insulated",
+      "travel mug"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 25,
+        "unit_price": "12.90"
+      },
+      {
+        "min_qty": 50,
+        "unit_price": "11.87"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "10.96"
+      },
+      {
+        "min_qty": 250,
+        "unit_price": "10.06"
+      }
+    ],
+    "setup_per_color": "55.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 4,
+    "moq": 25,
+    "lead_days": 15,
+    "rush_days": 11,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": true,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "DW-1003",
+    "name": "Ceramic Coffee Mug 11oz",
+    "category": "drinkware",
+    "description": "Classic glossy ceramic mug, dishwasher safe",
+    "tags": [
+      "mug",
+      "coffee",
+      "ceramic"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 25,
+        "unit_price": "3.85"
+      },
+      {
+        "min_qty": 50,
+        "unit_price": "3.54"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "3.27"
+      },
+      {
+        "min_qty": 250,
+        "unit_price": "3.00"
+      }
+    ],
+    "setup_per_color": "45.00",
+    "extra_color_per_unit": "0.10",
+    "max_colors": 6,
+    "moq": 25,
+    "lead_days": 15,
+    "rush_days": 11,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": true,
+    "prop65_flag": true,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "DW-1004",
+    "name": "Recycled Plastic Water Bottle 24oz",
+    "category": "drinkware",
+    "description": "Single-wall bottle made from recycled plastic, screw cap",
+    "tags": [
+      "bottle",
+      "water",
+      "recycled",
+      "sports"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 50,
+        "unit_price": "2.95"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "2.71"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "2.51"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "2.30"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 4,
+    "moq": 50,
+    "lead_days": 7,
+    "rush_days": 3,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": true,
+    "prop65_flag": false,
+    "origin": "US",
+    "verified_claims": [
+      "Made in USA"
+    ]
+  },
+  {
+    "sku": "KD-1001",
+    "name": "Kids Sipper Bottle 12oz",
+    "category": "kids",
+    "description": "Spill-resistant sipper bottle sized for children",
+    "tags": [
+      "kids",
+      "children",
+      "bottle",
+      "sipper"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 25,
+        "unit_price": "4.60"
+      },
+      {
+        "min_qty": 50,
+        "unit_price": "4.23"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "3.91"
+      },
+      {
+        "min_qty": 250,
+        "unit_price": "3.59"
+      }
+    ],
+    "setup_per_color": "35.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 5,
+    "moq": 25,
+    "lead_days": 15,
+    "rush_days": 11,
+    "rush_pct": "0.15",
+    "childrens_product": true,
+    "food_contact": true,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": [
+      "Third-party tested"
+    ]
+  },
+  {
+    "sku": "BG-1001",
+    "name": "Cotton Canvas Tote Bag",
+    "category": "bags",
+    "description": "12oz natural cotton canvas tote with reinforced handles",
+    "tags": [
+      "tote",
+      "bag",
+      "cotton",
+      "canvas",
+      "shopping"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 250,
+        "unit_price": "3.20"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "2.94"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "2.72"
+      },
+      {
+        "min_qty": 2500,
+        "unit_price": "2.50"
+      }
+    ],
+    "setup_per_color": "55.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 5,
+    "moq": 250,
+    "lead_days": 7,
+    "rush_days": 3,
+    "rush_pct": "0.20",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "US",
+    "verified_claims": [
+      "Made in USA"
+    ]
+  },
+  {
+    "sku": "BG-1002",
+    "name": "Non-Woven Grocery Tote",
+    "category": "bags",
+    "description": "Lightweight laminated non-woven reusable shopping tote",
+    "tags": [
+      "tote",
+      "bag",
+      "grocery",
+      "reusable"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 250,
+        "unit_price": "1.45"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "1.33"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "1.23"
+      },
+      {
+        "min_qty": 2500,
+        "unit_price": "1.13"
+      }
+    ],
+    "setup_per_color": "45.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 4,
+    "moq": 250,
+    "lead_days": 12,
+    "rush_days": 8,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "BG-1003",
+    "name": "Drawstring Backpack",
+    "category": "bags",
+    "description": "Polyester cinch backpack with front pocket",
+    "tags": [
+      "backpack",
+      "drawstring",
+      "bag",
+      "gym"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "2.10"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "1.93"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "1.78"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "1.64"
+      }
+    ],
+    "setup_per_color": "55.00",
+    "extra_color_per_unit": "0.15",
+    "max_colors": 4,
+    "moq": 100,
+    "lead_days": 15,
+    "rush_days": 10,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "BG-1004",
+    "name": "Insulated Lunch Cooler",
+    "category": "bags",
+    "description": "Zippered insulated lunch bag with bottle holder",
+    "tags": [
+      "cooler",
+      "lunch",
+      "bag",
+      "insulated"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 250,
+        "unit_price": "6.30"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "5.80"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "5.36"
+      },
+      {
+        "min_qty": 2500,
+        "unit_price": "4.91"
+      }
+    ],
+    "setup_per_color": "45.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 6,
+    "moq": 250,
+    "lead_days": 12,
+    "rush_days": 7,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": true,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "AP-1001",
+    "name": "Cotton Crew T-Shirt",
+    "category": "apparel",
+    "description": "Midweight 100% cotton unisex crew neck",
+    "tags": [
+      "tshirt",
+      "t-shirt",
+      "shirt",
+      "cotton",
+      "apparel"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 25,
+        "unit_price": "5.40"
+      },
+      {
+        "min_qty": 50,
+        "unit_price": "4.97"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "4.59"
+      },
+      {
+        "min_qty": 250,
+        "unit_price": "4.21"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.15",
+    "max_colors": 6,
+    "moq": 25,
+    "lead_days": 15,
+    "rush_days": 10,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "KD-1002",
+    "name": "Youth Cotton T-Shirt",
+    "category": "kids",
+    "description": "Soft cotton youth tee in children's sizes",
+    "tags": [
+      "tshirt",
+      "t-shirt",
+      "youth",
+      "kids",
+      "children"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "5.10"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "4.69"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "4.34"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "3.98"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 4,
+    "moq": 100,
+    "lead_days": 7,
+    "rush_days": null,
+    "rush_pct": "0.15",
+    "childrens_product": true,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": [
+      "Third-party tested"
+    ]
+  },
+  {
+    "sku": "AP-1002",
+    "name": "Embroidered Dad Cap",
+    "category": "apparel",
+    "description": "Unstructured six-panel cotton twill cap",
+    "tags": [
+      "cap",
+      "hat",
+      "embroidered",
+      "headwear"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "6.75"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "6.21"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "5.74"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "5.26"
+      }
+    ],
+    "setup_per_color": "55.00",
+    "extra_color_per_unit": "0.15",
+    "max_colors": 6,
+    "moq": 100,
+    "lead_days": 15,
+    "rush_days": null,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "AP-1003",
+    "name": "Fleece Quarter-Zip",
+    "category": "apparel",
+    "description": "Midweight microfleece quarter-zip pullover",
+    "tags": [
+      "fleece",
+      "jacket",
+      "pullover",
+      "apparel"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "17.80"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "16.38"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "15.13"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "13.88"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 4,
+    "moq": 100,
+    "lead_days": 7,
+    "rush_days": null,
+    "rush_pct": "0.20",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "WR-1001",
+    "name": "Click Ballpoint Pen",
+    "category": "writing",
+    "description": "Retractable ballpoint pen, black ink, plastic barrel",
+    "tags": [
+      "pen",
+      "ballpoint",
+      "writing",
+      "click"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 250,
+        "unit_price": "0.55"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "0.51"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "0.47"
+      },
+      {
+        "min_qty": 2500,
+        "unit_price": "0.43"
+      }
+    ],
+    "setup_per_color": "45.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 6,
+    "moq": 250,
+    "lead_days": 10,
+    "rush_days": null,
+    "rush_pct": "0.20",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "US",
+    "verified_claims": [
+      "Made in USA"
+    ]
+  },
+  {
+    "sku": "WR-1002",
+    "name": "Metal Stylus Pen",
+    "category": "writing",
+    "description": "Aluminum pen with capacitive stylus tip",
+    "tags": [
+      "pen",
+      "stylus",
+      "metal",
+      "writing"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "1.30"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "1.20"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "1.10"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "1.01"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 6,
+    "moq": 100,
+    "lead_days": 7,
+    "rush_days": 2,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "OF-1001",
+    "name": "Spiral Notebook 5x7",
+    "category": "office",
+    "description": "70-sheet spiral notebook with printed cover",
+    "tags": [
+      "notebook",
+      "journal",
+      "paper",
+      "office"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "1.95"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "1.79"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "1.66"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "1.52"
+      }
+    ],
+    "setup_per_color": "55.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 4,
+    "moq": 100,
+    "lead_days": 12,
+    "rush_days": null,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "US",
+    "verified_claims": [
+      "Made in USA"
+    ]
+  },
+  {
+    "sku": "OF-1002",
+    "name": "Sticky Note Cube",
+    "category": "office",
+    "description": "400 colored sticky notes in a cube",
+    "tags": [
+      "sticky",
+      "notes",
+      "cube",
+      "office"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 50,
+        "unit_price": "2.40"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "2.21"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "2.04"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "1.87"
+      }
+    ],
+    "setup_per_color": "35.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 4,
+    "moq": 50,
+    "lead_days": 10,
+    "rush_days": 6,
+    "rush_pct": "0.20",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "TC-1001",
+    "name": "Wireless Charging Pad",
+    "category": "tech",
+    "description": "10W Qi charging pad with imprint area",
+    "tags": [
+      "charger",
+      "wireless",
+      "tech",
+      "qi"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "8.90"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "8.19"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "7.56"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "6.94"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 4,
+    "moq": 100,
+    "lead_days": 7,
+    "rush_days": 2,
+    "rush_pct": "0.20",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": true,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "TC-1002",
+    "name": "Power Bank 5000mAh",
+    "category": "tech",
+    "description": "Slim lithium power bank with USB-C",
+    "tags": [
+      "power bank",
+      "battery",
+      "charger",
+      "tech"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 250,
+        "unit_price": "9.70"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "8.92"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "8.24"
+      },
+      {
+        "min_qty": 2500,
+        "unit_price": "7.57"
+      }
+    ],
+    "setup_per_color": "35.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 6,
+    "moq": 250,
+    "lead_days": 12,
+    "rush_days": 7,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": true,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "TC-1003",
+    "name": "Bluetooth Speaker Mini",
+    "category": "tech",
+    "description": "Pocket Bluetooth speaker with lanyard",
+    "tags": [
+      "speaker",
+      "bluetooth",
+      "audio",
+      "tech"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 50,
+        "unit_price": "10.60"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "9.75"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "9.01"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "8.27"
+      }
+    ],
+    "setup_per_color": "55.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 4,
+    "moq": 50,
+    "lead_days": 7,
+    "rush_days": null,
+    "rush_pct": "0.20",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": true,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "TC-1004",
+    "name": "USB Flash Drive 16GB",
+    "category": "tech",
+    "description": "Swivel flash drive with full-color decoration",
+    "tags": [
+      "usb",
+      "flash drive",
+      "storage",
+      "tech"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 250,
+        "unit_price": "4.35"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "4.00"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "3.70"
+      },
+      {
+        "min_qty": 2500,
+        "unit_price": "3.39"
+      }
+    ],
+    "setup_per_color": "35.00",
+    "extra_color_per_unit": "0.15",
+    "max_colors": 4,
+    "moq": 250,
+    "lead_days": 7,
+    "rush_days": 3,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "WL-1001",
+    "name": "Silicone Wristband",
+    "category": "wellness",
+    "description": "Debossed silicone wristband, adult size",
+    "tags": [
+      "wristband",
+      "bracelet",
+      "silicone",
+      "awareness"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 250,
+        "unit_price": "0.42"
+      },
+      {
+        "min_qty": 500,
+        "unit_price": "0.39"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "0.36"
+      },
+      {
+        "min_qty": 2500,
+        "unit_price": "0.33"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.15",
+    "max_colors": 6,
+    "moq": 250,
+    "lead_days": 15,
+    "rush_days": 10,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "WL-1002",
+    "name": "Hand Sanitizer 2oz",
+    "category": "wellness",
+    "description": "Pocket-size gel sanitizer with printed label",
+    "tags": [
+      "sanitizer",
+      "hand",
+      "wellness",
+      "gel"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 25,
+        "unit_price": "1.85"
+      },
+      {
+        "min_qty": 50,
+        "unit_price": "1.70"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "1.57"
+      },
+      {
+        "min_qty": 250,
+        "unit_price": "1.44"
+      }
+    ],
+    "setup_per_color": "55.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 6,
+    "moq": 25,
+    "lead_days": 12,
+    "rush_days": null,
+    "rush_pct": "0.20",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "US",
+    "verified_claims": [
+      "Made in USA"
+    ]
+  },
+  {
+    "sku": "OD-1001",
+    "name": "Bamboo Utensil Set",
+    "category": "outdoor",
+    "description": "Reusable bamboo fork, knife and spoon in a pouch",
+    "tags": [
+      "utensil",
+      "bamboo",
+      "eco",
+      "cutlery",
+      "reusable"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 25,
+        "unit_price": "3.05"
+      },
+      {
+        "min_qty": 50,
+        "unit_price": "2.81"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "2.59"
+      },
+      {
+        "min_qty": 250,
+        "unit_price": "2.38"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.20",
+    "max_colors": 4,
+    "moq": 25,
+    "lead_days": 10,
+    "rush_days": 5,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": true,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "OD-1002",
+    "name": "Compact Umbrella",
+    "category": "outdoor",
+    "description": "Manual open folding umbrella with sleeve",
+    "tags": [
+      "umbrella",
+      "rain",
+      "outdoor"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 25,
+        "unit_price": "7.20"
+      },
+      {
+        "min_qty": 50,
+        "unit_price": "6.62"
+      },
+      {
+        "min_qty": 100,
+        "unit_price": "6.12"
+      },
+      {
+        "min_qty": 250,
+        "unit_price": "5.62"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 4,
+    "moq": 25,
+    "lead_days": 10,
+    "rush_days": null,
+    "rush_pct": "0.25",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  },
+  {
+    "sku": "KD-1003",
+    "name": "Plush Bear 8in",
+    "category": "kids",
+    "description": "Soft plush bear with imprinted shirt",
+    "tags": [
+      "plush",
+      "toy",
+      "bear",
+      "kids",
+      "children"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 100,
+        "unit_price": "5.95"
+      },
+      {
+        "min_qty": 200,
+        "unit_price": "5.47"
+      },
+      {
+        "min_qty": 400,
+        "unit_price": "5.06"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "4.64"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 5,
+    "moq": 100,
+    "lead_days": 7,
+    "rush_days": 2,
+    "rush_pct": "0.15",
+    "childrens_product": true,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": [
+      "Third-party tested"
+    ]
+  },
+  {
+    "sku": "WL-1003",
+    "name": "Stress Ball Star",
+    "category": "wellness",
+    "description": "Foam stress ball in star shape",
+    "tags": [
+      "stress",
+      "ball",
+      "foam",
+      "toy"
+    ],
+    "price_breaks": [
+      {
+        "min_qty": 500,
+        "unit_price": "0.78"
+      },
+      {
+        "min_qty": 1000,
+        "unit_price": "0.72"
+      },
+      {
+        "min_qty": 2000,
+        "unit_price": "0.66"
+      },
+      {
+        "min_qty": 5000,
+        "unit_price": "0.61"
+      }
+    ],
+    "setup_per_color": "50.00",
+    "extra_color_per_unit": "0.12",
+    "max_colors": 4,
+    "moq": 500,
+    "lead_days": 15,
+    "rush_days": null,
+    "rush_pct": "0.15",
+    "childrens_product": false,
+    "food_contact": false,
+    "prop65_flag": false,
+    "origin": "Imported",
+    "verified_claims": []
+  }
+]

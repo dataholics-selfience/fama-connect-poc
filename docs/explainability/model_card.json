@@ -1,0 +1,80 @@
+{
+  "model": "GradientBoostingClassifier(n_estimators=80, max_depth=3)",
+  "task": "advisory 'needs compliance review' score",
+  "data": "4000 SYNTHETIC orders, labels from a hand-written logistic rule + noise (seed 11)",
+  "auc_holdout": 0.7904,
+  "positive_rate": 0.2632,
+  "features": [
+    "childrens_product",
+    "food_contact",
+    "prop65_flag",
+    "imported",
+    "made_in_usa_claim_requested",
+    "marketing_claim_requested",
+    "ship_to_california",
+    "order_value_usd",
+    "quantity",
+    "color_count",
+    "rush_order"
+  ],
+  "intended_use": "Demonstrate SHAP plumbing. Not predictive of real compliance risk.",
+  "limits": "Re-learns its own synthetic rule; deterministic rules remain the authority; score can only add review.",
+  "shap_additivity_max_error_on_200_holdout": 3.1086244689504383e-15,
+  "global_importance": [
+    {
+      "feature": "childrens_product",
+      "label": "Children's product",
+      "mean_abs_shap": 0.54571
+    },
+    {
+      "feature": "food_contact",
+      "label": "Food-contact product",
+      "mean_abs_shap": 0.38218
+    },
+    {
+      "feature": "order_value_usd",
+      "label": "Order value (USD)",
+      "mean_abs_shap": 0.33623
+    },
+    {
+      "feature": "made_in_usa_claim_requested",
+      "label": "'Made in USA' claim requested",
+      "mean_abs_shap": 0.22592
+    },
+    {
+      "feature": "prop65_flag",
+      "label": "Prop 65 flag",
+      "mean_abs_shap": 0.20273
+    },
+    {
+      "feature": "marketing_claim_requested",
+      "label": "Other marketing claim requested",
+      "mean_abs_shap": 0.15333
+    },
+    {
+      "feature": "quantity",
+      "label": "Quantity",
+      "mean_abs_shap": 0.08934
+    },
+    {
+      "feature": "rush_order",
+      "label": "Rush order",
+      "mean_abs_shap": 0.07247
+    },
+    {
+      "feature": "ship_to_california",
+      "label": "Ships to California",
+      "mean_abs_shap": 0.04134
+    },
+    {
+      "feature": "imported",
+      "label": "Imported product",
+      "mean_abs_shap": 0.0404
+    },
+    {
+      "feature": "color_count",
+      "label": "Imprint colors",
+      "mean_abs_shap": 0.02947
+    }
+  ]
+}

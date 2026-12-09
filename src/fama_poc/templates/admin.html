@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin analytics - quote agent</title><style>{% include '_base.css' %}</style></head><body>
+<div class="banner">{{ disclaimer }}</div>
+<main>
+{% macro bars(d) %}{% set mx = (d.values()|max) if d else 1 %}{% for k, v in d.items() %}<div class="bar"><span class="l" title="{{ k }}">{{ k }}</span><i style="width:{{ (v / (mx or 1) * 200)|round|int }}px"></i><span class="mono">{{ v }}</span></div>{% else %}<p class="sub">No data yet.</p>{% endfor %}{% endmacro %}
+<h1>Admin analytics</h1><p class="sub">Compliance and operations view - v{{ version }}. Aggregates only; personal data is pseudonymous or absent.</p>
+<div class="grid g4">
+<div class="card kpi"><b>{{ a.totals.decisions }}</b><span>decisions</span></div>
+<div class="card kpi"><b>{{ a.totals.delivered }}</b><span>delivered (verified)</span></div>
+<div class="card kpi"><b>{{ a.totals.denied }}</b><span>denied by design</span></div>
+<div class="card kpi"><b>{{ a.totals.refused }}</b><span>refused after 3 attempts</span></div>
+<div class="card kpi"><b>{{ (a.totals.first_attempt_pass_rate * 100)|round(1) }}%</b><span>passed on attempt 1</span></div>
+<div class="card kpi"><b>{{ a.totals.retried_then_delivered }}</b><span>caught by a check, then delivered</span></div>
+<div class="card kpi"><b>{{ a.latency_ms.p50 }} / {{ a.latency_ms.p95 }}</b><span>latency p50 / p95 (ms)</span></div>
+<div class="card kpi"><b>{{ (a.review_rate * 100)|round(1) }}%</b><span>delivered quotes flagged for review</span></div>
+</div>
+<div class="grid g2" style="margin-top:14px">
+<div class="card"><h2>Attempts per decision</h2>{{ bars(a.attempts) }}</div>
+<div class="card"><h2>Denials by design (never retried)</h2>{{ bars(a.denial_codes) }}</div>
+{% for check, codes in a.check_failures.items() %}<div class="card"><h2>Check failures: {{ check }}</h2>{{ bars(codes) }}</div>{% endfor %}
+<div class="card"><h2>SHAP - mean |contribution| on delivered quotes</h2>
+{% set mx = (a.shap_global|map(attribute='mean_abs_shap')|max) if a.shap_global else 1 %}
+{% for s in a.shap_global[:8] %}<div class="bar"><span class="l">{{ s.label }}</span><i style="width:{{ (s.mean_abs_shap / (mx or 1) * 200)|round|int }}px"></i><span class="mono">{{ s.mean_abs_shap }}</span></div>{% else %}<p class="sub">No data yet.</p>{% endfor %}
+<p class="sub">Synthetic model - demonstrates explainability, not real risk.</p></div>
+<div class="card"><h2>Quotes by category</h2>{{ bars(a.by_category) }}</div>
+<div class="card"><h2>Privacy operations</h2>
+<table><tr><th>PII redactions before the model</th><td class="mono">{{ a.privacy.redactions }}</td></tr>
+<tr><th>Data-subject requests</th><td class="mono">{{ a.privacy.dsr }}</td></tr>
+<tr><th>Consent ledger entries</th><td>{{ a.privacy.consent_entries }}</td></tr>
+<tr><th>Do-not-sell/share subjects</th><td>{{ a.privacy.do_not_sell_share_subjects }}</td></tr>
+<tr><th>Erased decisions (tombstones kept)</th><td>{{ a.privacy.erased_decisions }}</td></tr></table></div>
+<div class="card"><h2>Audit chain</h2><p>{% if a.audit.valid %}<span class="pill delivered">VALID</span>{% else %}<span class="pill refused">BROKEN at block {{ a.audit.first_invalid_index }}</span>{% endif %}
+&nbsp;{{ a.audit.blocks }} blocks</p><p class="mono">head {{ a.audit.head }}</p></div>
+</div>
+<div class="card" style="margin-top:14px"><h2>Recent decisions</h2>
+<table><tr><th>id</th><th>outcome</th><th>attempts</th><th>code</th><th>ms</th><th>regulator pack</th></tr>
+{% for d in recent %}<tr><td class="mono">{{ d.id }}</td><td><span class="pill {{ d.outcome }}">{{ d.outcome }}</span></td><td>{{ d.attempts }}</td><td>{{ d.code or '-' }}</td><td>{{ d.latency_ms|round(1) }}</td>
+<td><a href="/v1/regulator-pack/{{ d.id }}?format=html&token={{ token|urlencode }}">open</a></td></tr>{% else %}<tr><td colspan="6" class="sub">No decisions yet - ask for a quote on the home page.</td></tr>{% endfor %}</table></div>
+<footer>Model card: {{ a.model.model }} - AUC {{ a.model.auc_holdout }} on synthetic hold-out. {{ a.model.limits }}</footer>
+</main></body></html>

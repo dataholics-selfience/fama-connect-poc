@@ -1,0 +1,13 @@
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14213d;--mute:#5b6577;--line:#e3e7ee;--brand:#1d4ed8;--ok:#0f7b4a;--warn:#b45309;--bad:#b91c1c;--banner:#fff4d6;--bannerink:#7a4b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1420;--card:#161e2e;--ink:#e8edf6;--mute:#9aa6bb;--line:#26324a;--brand:#7aa2ff;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--banner:#3a2c08;--bannerink:#ffd98a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.banner{background:var(--banner);color:var(--bannerink);text-align:center;padding:8px 16px;font-weight:600;font-size:13px;letter-spacing:.02em}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 56px}h1{font-size:24px;margin:8px 0 2px}h2{font-size:16px;margin:0 0 10px}
+.sub{color:var(--mute);margin:0 0 18px}.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}.kpi b{display:block;font-size:26px}.kpi span{color:var(--mute);font-size:13px}
+.bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px}.bar i{display:block;height:10px;border-radius:5px;background:var(--brand);min-width:2px}.bar .l{flex:0 0 150px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar .mono{white-space:nowrap}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;color:#fff}.delivered{background:var(--ok)}.denied{background:var(--warn)}.refused{background:var(--bad)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-weight:600}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;word-break:break-all}a{color:var(--brand)}
+button,input,textarea,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}button{background:var(--brand);color:#fff;border:0;font-weight:600;cursor:pointer}
+footer{color:var(--mute);font-size:12px;margin-top:28px}
